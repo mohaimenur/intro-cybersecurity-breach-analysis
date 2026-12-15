@@ -18,11 +18,6 @@ The completed worksheet is in [`M1 Lab What was Taken - completed.pdf`](M1%20Lab
 
 Four of the five breaches started with stolen or socially engineered credentials combined with missing MFA or weak identity checks. None of them needed a zero-day exploit.
 
-## Notes on the figures
-
-- **Qantas (5.7M)** and **Medibank (9.7M)** come from the company and the Australian regulator (OAIC).
-- **Ticketmaster (560M)** and **Change Healthcare (4 TB)** are figures claimed by the attackers and were not confirmed by the companies.
-
 ## References
 
 **Qantas**
