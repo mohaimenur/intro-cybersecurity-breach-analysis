@@ -1,28 +1,28 @@
 # What was Taken? – Security Breach Lab
 
-Completed **M1 Lab: What was Taken?** from **Introduction to Cybersecurity**, offered by Cisco Networking Academy. The lab asks for examples of real security breaches, with what was taken, which exploits were used, how each breach could have been prevented, and a source for each.
+Completed **M1 Lab: What was Taken?** from **Introduction to Cybersecurity**, offered by Cisco Networking Academy. The lab asks for real examples of security breaches: what was taken, how the hackers got in, how it could have been prevented, and a source for each.
 
 The completed worksheet is in [`M1 Lab What was Taken - completed.pdf`](M1%20Lab%20What%20was%20Taken%20-%20completed.pdf).
 
 ## Summary
 
-| Date | Organisation | What was taken | Exploits used | Prevention |
+| Date | Organisation | What was taken | How the hackers got in | How to prevent it |
 |---|---|---|---|---|
-| Jun–Jul 2025 | Qantas (Australia) | Personal data of 5.7M customers (names, emails, phones, addresses, birth dates, frequent flyer numbers); leaked on the dark web | Vishing of third-party call centre staff; access to a Salesforce-based customer service platform | Vendor risk management; phishing-resistant MFA; caller verification and vishing training |
-| Apr 2025 | Marks & Spencer (UK) | Customer contact details, birth dates and order history; online orders halted for weeks | Help desk social engineering (attacker posed as staff and got a password reset); ransomware (Scattered Spider) | Out-of-band checks for password/MFA resets; help desk training; least privilege |
-| Apr–May 2024 | Ticketmaster (Live Nation), via Snowflake | ~560M customer records (attacker claim); offered for sale on a dark web forum | Credential stuffing with infostealer-stolen logins; no MFA or IP allow lists; passwords never rotated | Enforce MFA on cloud accounts; rotate credentials; IP allow lists and leak monitoring |
-| Feb 2024 | Change Healthcare (UnitedHealth, US) | ~4 TB of sensitive data (attacker claim); health records of millions of Americans | Stolen credentials on a Citrix portal with no MFA; lateral movement; BlackCat ransomware | MFA on all remote access; network segmentation; offline backups |
-| Aug–Oct 2022 | Medibank (Australia) | Personal data of 9.7M people, including Medicare numbers and health claims; posted on the dark web | Infostealer stole a contractor's saved admin login; VPN had no MFA; EDR alerts ignored | Enforce MFA on VPN; no work passwords in personal browsers; triage alerts |
+| Jun–Jul 2025 | Qantas (Australia) | Data of 5.7 million customers: names, emails, phone numbers, addresses, birthdays, frequent flyer numbers. Later leaked online. | A hacker phoned call centre staff pretending to be IT support. Staff were tricked into giving access to the customer system. | Check who is calling before giving access. Train staff to spot fake calls. Check the security of outside companies. |
+| Apr 2025 | Marks & Spencer (UK) | Customer names, emails, addresses and birthdays, plus online order history. Online shopping stopped for weeks. | A hacker called the IT help desk pretending to be a staff member. The help desk reset the password for them. Hackers then launched ransomware. | Confirm identity before resetting passwords. Train help desk staff. Give staff only the access they need. |
+| Apr–May 2024 | Ticketmaster (Live Nation), via Snowflake | About 560 million customer records (hackers' claim). Put up for sale online. | Hackers used passwords stolen by malware. Accounts had no MFA. Passwords were never changed. | Turn on MFA for all accounts. Change passwords regularly. Only allow logins from trusted networks. |
+| Feb 2024 | Change Healthcare (UnitedHealth, US) | About 4 TB of data (hackers' claim). Health records of millions of Americans. | Hackers used a stolen password. The remote login had no MFA. They spread inside and launched ransomware. | Turn on MFA for remote access. Split the network into separate sections. Keep offline backups. |
+| Aug–Oct 2022 | Medibank (Australia) | Data of 9.7 million people, including Medicare numbers and health claims. Posted on the dark web. | Malware stole a contractor's saved password. Hackers used it to log into the VPN, which had no MFA. Security alerts were ignored. | Turn on MFA for the VPN. Don't save work passwords in personal browsers. Act on security alerts quickly. |
 
 ## Key finding
 
-Four of the five breaches started with stolen or socially engineered credentials combined with missing MFA or weak identity checks. None of them needed a zero-day exploit.
+Four of the five breaches started with a stolen password or a staff member being tricked, and the login had no MFA or weak identity checks. None of them needed advanced hacking.
 
 ## References
 
 **Qantas**
 1. Insurance Journal (2025). https://www.insurancejournal.com/news/international/2025/07/10/831030.htm
-2. Cybersecurity News (2025). https://cybersecuritynews.com/qantas-data-breach-exposes-millions-of-records/
+2. iTnews (2026). https://www.itnews.com.au/news/qantas-escapes-formal-oaic-probe-over-2025-vishing-breach-627414
 
 **Marks & Spencer**
 1. BleepingComputer (2025). https://www.bleepingcomputer.com/news/security/mands-confirms-social-engineering-led-to-massive-ransomware-attack/

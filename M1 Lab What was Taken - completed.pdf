@@ -52,7 +52,7 @@ endobj
 endobj
 5 0 obj
 <<
-/Length 22944
+/Length 23445
 >>
 stream
 q
@@ -710,38 +710,43 @@ BT
 ET
 0.12 0.16 0.27 rg
 BT
-1 0 0 1 683.08 508.5 Tm
+1 0 0 1 683.08 517.125 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 695.08 508.5 Tm
-(5\0567M customers\047 personal data) Tj
+1 0 0 1 695.08 517.125 Tm
+(Data of 5\0567 million customers) Tj
 T*
 ET
 BT
-1 0 0 1 683.08 491.25 Tm
+1 0 0 1 683.08 499.875 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 695.08 491.25 Tm
-(Names\054 emails\054 phones\054 addresses\054) Tj
+1 0 0 1 695.08 499.875 Tm
+(Names\054 emails\054 phone numbers\054) Tj
 T*
 ET
 BT
-1 0 0 1 695.08 474 Tm
-(birth dates\054 frequent flyer numbers) Tj
+1 0 0 1 695.08 482.625 Tm
+(addresses\054 birthdays\054 frequent flyer) Tj
 T*
 ET
 BT
-1 0 0 1 683.08 456.75 Tm
+1 0 0 1 695.08 465.375 Tm
+(numbers) Tj
+T*
+ET
+BT
+1 0 0 1 683.08 448.125 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 695.08 456.75 Tm
-(Leaked on dark web) Tj
+1 0 0 1 695.08 448.125 Tm
+(Later leaked online) Tj
 T*
 ET
 BT
@@ -750,28 +755,33 @@ BT
 ET
 0.12 0.16 0.27 rg
 BT
-1 0 0 1 978.92 499.875 Tm
+1 0 0 1 978.92 508.5 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 990.92 499.875 Tm
-(Vishing of third\055party call centre staff) Tj
+1 0 0 1 990.92 508.5 Tm
+(A hacker phoned call centre staff) Tj
 T*
 ET
 BT
-1 0 0 1 978.92 482.625 Tm
+1 0 0 1 990.92 491.25 Tm
+(pretending to be IT support) Tj
+T*
+ET
+BT
+1 0 0 1 978.92 474 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 990.92 482.625 Tm
-(Access to Salesforce\055based) Tj
+1 0 0 1 990.92 474 Tm
+(Staff were tricked into giving access) Tj
 T*
 ET
 BT
-1 0 0 1 990.92 465.375 Tm
-(customer service platform) Tj
+1 0 0 1 990.92 456.75 Tm
+(to the customer system) Tj
 T*
 ET
 BT
@@ -780,38 +790,43 @@ BT
 ET
 0.12 0.16 0.27 rg
 BT
-1 0 0 1 1274.16 508.5 Tm
+1 0 0 1 1274.16 517.125 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 1286.16 508.5 Tm
-(Vendor risk management) Tj
+1 0 0 1 1286.16 517.125 Tm
+(Check who is calling before giving) Tj
 T*
 ET
 BT
-1 0 0 1 1274.16 491.25 Tm
+1 0 0 1 1286.16 499.875 Tm
+(access) Tj
+T*
+ET
+BT
+1 0 0 1 1274.16 482.625 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 1286.16 491.25 Tm
-(Phishing\055resistant MFA) Tj
+1 0 0 1 1286.16 482.625 Tm
+(Train staff to spot fake calls) Tj
 T*
 ET
 BT
-1 0 0 1 1274.16 474 Tm
+1 0 0 1 1274.16 465.375 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 1286.16 474 Tm
-(Caller verification and vishing) Tj
+1 0 0 1 1286.16 465.375 Tm
+(Check the security of outside) Tj
 T*
 ET
 BT
-1 0 0 1 1286.16 456.75 Tm
-(training) Tj
+1 0 0 1 1286.16 448.125 Tm
+(companies) Tj
 T*
 ET
 BT
@@ -845,12 +860,12 @@ ET
 0 0.35 0.7 RG
 BT
 1 0 0 1 1590 472.5 Tm
-(Cybersecurity News \0502025\051) Tj
+(iTnews \0502026\051) Tj
 T*
 ET
 n
 1590 470.5 m
-1770.87 470.5 l
+1685.025 470.5 l
 S
 BT
 /F2 17 Tf
@@ -884,12 +899,12 @@ T*
 ET
 BT
 1 0 0 1 695.08 411.5 Tm
-(Customer contact details and birth) Tj
+(Customer names\054 emails\054 addresses) Tj
 T*
 ET
 BT
 1 0 0 1 695.08 394.25 Tm
-(dates) Tj
+(and birthdays) Tj
 T*
 ET
 BT
@@ -899,7 +914,7 @@ T*
 ET
 BT
 1 0 0 1 695.08 377 Tm
-(Order history) Tj
+(Online order history) Tj
 T*
 ET
 BT
@@ -909,7 +924,7 @@ T*
 ET
 BT
 1 0 0 1 695.08 359.75 Tm
-(Online orders halted for weeks) Tj
+(Online shopping stopped for weeks) Tj
 T*
 ET
 BT
@@ -918,38 +933,43 @@ BT
 ET
 0.12 0.16 0.27 rg
 BT
-1 0 0 1 978.92 411.5 Tm
+1 0 0 1 978.92 420.125 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 990.92 411.5 Tm
-(Help desk social engineering) Tj
+1 0 0 1 990.92 420.125 Tm
+(A hacker called the IT help desk) Tj
 T*
 ET
 BT
-1 0 0 1 978.92 394.25 Tm
+1 0 0 1 990.92 402.875 Tm
+(pretending to be a staff member) Tj
+T*
+ET
+BT
+1 0 0 1 978.92 385.625 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 990.92 394.25 Tm
-(Attacker posed as staff\054 got) Tj
+1 0 0 1 990.92 385.625 Tm
+(The help desk reset the password) Tj
 T*
 ET
 BT
-1 0 0 1 990.92 377 Tm
-(password reset) Tj
+1 0 0 1 990.92 368.375 Tm
+(for them) Tj
 T*
 ET
 BT
-1 0 0 1 978.92 359.75 Tm
+1 0 0 1 978.92 351.125 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 990.92 359.75 Tm
-(Ransomware \050Scattered Spider\051) Tj
+1 0 0 1 990.92 351.125 Tm
+(Hackers then launched ransomware) Tj
 T*
 ET
 BT
@@ -964,12 +984,12 @@ T*
 ET
 BT
 1 0 0 1 1286.16 411.5 Tm
-(Out\055of\055band checks for) Tj
+(Confirm identity before resetting) Tj
 T*
 ET
 BT
 1 0 0 1 1286.16 394.25 Tm
-(password\057MFA resets) Tj
+(passwords) Tj
 T*
 ET
 BT
@@ -979,7 +999,7 @@ T*
 ET
 BT
 1 0 0 1 1286.16 377 Tm
-(Help desk training) Tj
+(Train help desk staff) Tj
 T*
 ET
 BT
@@ -989,7 +1009,7 @@ T*
 ET
 BT
 1 0 0 1 1286.16 359.75 Tm
-(Least privilege) Tj
+(Give staff only the access they need) Tj
 T*
 ET
 BT
@@ -1067,12 +1087,12 @@ T*
 ET
 BT
 1 0 0 1 695.08 305.875 Tm
-(\176560M customer records \050claimed) Tj
+(About 560 million customer records) Tj
 T*
 ET
 BT
 1 0 0 1 695.08 288.625 Tm
-(by attackers\051) Tj
+(\050hackers\047 claim\051) Tj
 T*
 ET
 BT
@@ -1082,7 +1102,7 @@ T*
 ET
 BT
 1 0 0 1 695.08 271.375 Tm
-(Sold on dark web forum) Tj
+(Put up for sale online) Tj
 T*
 ET
 BT
@@ -1097,12 +1117,12 @@ T*
 ET
 BT
 1 0 0 1 990.92 314.5 Tm
-(Credential stuffing with) Tj
+(Hackers used passwords stolen by) Tj
 T*
 ET
 BT
 1 0 0 1 990.92 297.25 Tm
-(infostealer\055stolen logins) Tj
+(malware) Tj
 T*
 ET
 BT
@@ -1112,7 +1132,7 @@ T*
 ET
 BT
 1 0 0 1 990.92 280 Tm
-(No MFA or IP allow lists) Tj
+(Accounts had no MFA) Tj
 T*
 ET
 BT
@@ -1122,7 +1142,7 @@ T*
 ET
 BT
 1 0 0 1 990.92 262.75 Tm
-(Passwords never rotated) Tj
+(Passwords were never changed) Tj
 T*
 ET
 BT
@@ -1131,33 +1151,38 @@ BT
 ET
 0.12 0.16 0.27 rg
 BT
-1 0 0 1 1274.16 305.875 Tm
+1 0 0 1 1274.16 314.5 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 1286.16 305.875 Tm
-(Enforce MFA on cloud accounts) Tj
+1 0 0 1 1286.16 314.5 Tm
+(Turn on MFA for all accounts) Tj
 T*
 ET
 BT
-1 0 0 1 1274.16 288.625 Tm
+1 0 0 1 1274.16 297.25 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 1286.16 288.625 Tm
-(Rotate credentials) Tj
+1 0 0 1 1286.16 297.25 Tm
+(Change passwords regularly) Tj
 T*
 ET
 BT
-1 0 0 1 1274.16 271.375 Tm
+1 0 0 1 1274.16 280 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 1286.16 271.375 Tm
-(IP allow lists and leak monitoring) Tj
+1 0 0 1 1286.16 280 Tm
+(Only allow logins from trusted) Tj
+T*
+ET
+BT
+1 0 0 1 1286.16 262.75 Tm
+(networks) Tj
 T*
 ET
 BT
@@ -1229,32 +1254,27 @@ BT
 ET
 0.12 0.16 0.27 rg
 BT
-1 0 0 1 683.08 217.5 Tm
+1 0 0 1 683.08 208.875 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 695.08 217.5 Tm
-(\1764 TB of sensitive data \050attacker) Tj
+1 0 0 1 695.08 208.875 Tm
+(About 4 TB of data \050hackers\047 claim\051) Tj
 T*
 ET
 BT
-1 0 0 1 695.08 200.25 Tm
-(claim\051) Tj
-T*
-ET
-BT
-1 0 0 1 683.08 183 Tm
+1 0 0 1 683.08 191.625 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 695.08 183 Tm
+1 0 0 1 695.08 191.625 Tm
 (Health records of millions of) Tj
 T*
 ET
 BT
-1 0 0 1 695.08 165.75 Tm
+1 0 0 1 695.08 174.375 Tm
 (Americans) Tj
 T*
 ET
@@ -1270,12 +1290,17 @@ T*
 ET
 BT
 1 0 0 1 990.92 217.5 Tm
-(Stolen credentials on Citrix portal) Tj
+(Hackers used a stolen password) Tj
+T*
+ET
+BT
+1 0 0 1 978.92 200.25 Tm
+<7f> Tj
 T*
 ET
 BT
 1 0 0 1 990.92 200.25 Tm
-(with no MFA) Tj
+(The remote login had no MFA) Tj
 T*
 ET
 BT
@@ -1285,17 +1310,12 @@ T*
 ET
 BT
 1 0 0 1 990.92 183 Tm
-(Lateral movement) Tj
-T*
-ET
-BT
-1 0 0 1 978.92 165.75 Tm
-<7f> Tj
+(They spread inside and launched) Tj
 T*
 ET
 BT
 1 0 0 1 990.92 165.75 Tm
-(BlackCat ransomware) Tj
+(ransomware) Tj
 T*
 ET
 BT
@@ -1304,33 +1324,38 @@ BT
 ET
 0.12 0.16 0.27 rg
 BT
-1 0 0 1 1274.16 208.875 Tm
+1 0 0 1 1274.16 217.5 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 1286.16 208.875 Tm
-(MFA on all remote access) Tj
+1 0 0 1 1286.16 217.5 Tm
+(Turn on MFA for remote access) Tj
 T*
 ET
 BT
-1 0 0 1 1274.16 191.625 Tm
+1 0 0 1 1274.16 200.25 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 1286.16 191.625 Tm
-(Network segmentation) Tj
+1 0 0 1 1286.16 200.25 Tm
+(Split the network into separate) Tj
 T*
 ET
 BT
-1 0 0 1 1274.16 174.375 Tm
+1 0 0 1 1286.16 183 Tm
+(sections) Tj
+T*
+ET
+BT
+1 0 0 1 1274.16 165.75 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 1286.16 174.375 Tm
-(Offline backups) Tj
+1 0 0 1 1286.16 165.75 Tm
+(Keep offline backups) Tj
 T*
 ET
 BT
@@ -1403,7 +1428,7 @@ T*
 ET
 BT
 1 0 0 1 695.08 120.5 Tm
-(9\0567M people\047s personal data) Tj
+(Data of 9\0567 million people) Tj
 T*
 ET
 BT
@@ -1428,7 +1453,7 @@ T*
 ET
 BT
 1 0 0 1 695.08 68.75 Tm
-(Posted on dark web) Tj
+(Posted on the dark web) Tj
 T*
 ET
 BT
@@ -1437,38 +1462,43 @@ BT
 ET
 0.12 0.16 0.27 rg
 BT
-1 0 0 1 978.92 120.5 Tm
+1 0 0 1 978.92 129.125 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 990.92 120.5 Tm
-(Infostealer stole contractor\047s saved) Tj
+1 0 0 1 990.92 129.125 Tm
+(Malware stole a contractor\047s saved) Tj
 T*
 ET
 BT
-1 0 0 1 990.92 103.25 Tm
-(admin login) Tj
+1 0 0 1 990.92 111.875 Tm
+(password) Tj
 T*
 ET
 BT
-1 0 0 1 978.92 86 Tm
+1 0 0 1 978.92 94.625 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 990.92 86 Tm
-(VPN had no MFA) Tj
+1 0 0 1 990.92 94.625 Tm
+(Hackers used it to log into the VPN\054) Tj
 T*
 ET
 BT
-1 0 0 1 978.92 68.75 Tm
+1 0 0 1 990.92 77.375 Tm
+(which had no MFA) Tj
+T*
+ET
+BT
+1 0 0 1 978.92 60.125 Tm
 <7f> Tj
 T*
 ET
 BT
-1 0 0 1 990.92 68.75 Tm
-(EDR alerts ignored) Tj
+1 0 0 1 990.92 60.125 Tm
+(Security alerts were ignored) Tj
 T*
 ET
 BT
@@ -1483,7 +1513,7 @@ T*
 ET
 BT
 1 0 0 1 1286.16 120.5 Tm
-(Enforce MFA on VPN) Tj
+(Turn on MFA for the VPN) Tj
 T*
 ET
 BT
@@ -1493,12 +1523,12 @@ T*
 ET
 BT
 1 0 0 1 1286.16 103.25 Tm
-(No work passwords in personal) Tj
+(Don\047t save work passwords in) Tj
 T*
 ET
 BT
 1 0 0 1 1286.16 86 Tm
-(browsers) Tj
+(personal browsers) Tj
 T*
 ET
 BT
@@ -1508,7 +1538,7 @@ T*
 ET
 BT
 1 0 0 1 1286.16 68.75 Tm
-(Triage alerts) Tj
+(Act on security alerts quickly) Tj
 T*
 ET
 BT
@@ -1945,10 +1975,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057cybersecuritynews\056com\057qantas\055data\055breach\055exposes\055millions\055of\055records\057)
+/URI (https\072\057\057www\056itnews\056com\056au\057news\057qantas\055escapes\055formal\055oaic\055probe\055over\0552025\055vishing\055breach\055627414)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 1590 468.5 1770.87 487.5 ]
+/Rect [ 1590 468.5 1685.025 487.5 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -2065,25 +2095,25 @@ xref
 0000000113 00000 n 
 0000000162 00000 n 
 0000000706 00000 n 
-0000023703 00000 n 
-0000023825 00000 n 
-0000023860 00000 n 
-0000026512 00000 n 
-0000026619 00000 n 
-0000026732 00000 n 
-0000027165 00000 n 
-0000027462 00000 n 
-0000119270 00000 n 
-0000119409 00000 n 
-0000119660 00000 n 
-0000119915 00000 n 
-0000120223 00000 n 
-0000120467 00000 n 
-0000120730 00000 n 
-0000121025 00000 n 
-0000121332 00000 n 
-0000121651 00000 n 
-0000121970 00000 n 
+0000024204 00000 n 
+0000024326 00000 n 
+0000024361 00000 n 
+0000027013 00000 n 
+0000027120 00000 n 
+0000027233 00000 n 
+0000027666 00000 n 
+0000027963 00000 n 
+0000119771 00000 n 
+0000119910 00000 n 
+0000120161 00000 n 
+0000120450 00000 n 
+0000120758 00000 n 
+0000121002 00000 n 
+0000121265 00000 n 
+0000121560 00000 n 
+0000121867 00000 n 
+0000122186 00000 n 
+0000122505 00000 n 
 trailer
 <<
 /Size 25
@@ -2091,5 +2121,5 @@ trailer
 /Info 1 0 R
 >>
 startxref
-122226
+122761
 %%EOF
